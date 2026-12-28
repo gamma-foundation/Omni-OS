@@ -1,0 +1,13 @@
+[SddmGreeterTheme]
+Name=Omni
+Description=Omni OS Login Screen
+Author=Omni OS
+License=MIT
+Type=sddm-theme
+Version=1.0
+Website=https://omnios.ai
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Email=hello@omnios.ai

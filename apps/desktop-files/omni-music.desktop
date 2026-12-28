@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Music
+GenericName=Music Player
+Comment=Listen to your music
+Exec=elisa %U
+Icon=omni-music
+Categories=AudioVideo;Audio;Player;
+Keywords=music;audio;player;mp3;flac;
+StartupNotify=true
+StartupWMClass=elisa
+MimeType=audio/mpeg;audio/x-flac;audio/ogg;audio/mp4;audio/x-wav;

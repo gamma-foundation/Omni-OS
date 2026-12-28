@@ -1,0 +1,46 @@
+{
+  "manifest_version": 2,
+  "version": "1.0",
+  "name": "Omni Browser Theme",
+  "description": "Dark macOS-inspired theme for Omni Browser",
+
+  "theme": {
+    "colors": {
+      "frame":                     [13,  13,  15 ],
+      "frame_inactive":            [10,  10,  12 ],
+      "frame_incognito":           [10,  10,  15 ],
+      "toolbar":                   [22,  22,  24 ],
+      "tab_background_text":       [152, 152, 160],
+      "tab_text":                  [235, 235, 245],
+      "tab_selected":              [28,  28,  30 ],
+      "bookmark_text":             [152, 152, 160],
+      "ntp_background":            [13,  13,  15 ],
+      "ntp_text":                  [235, 235, 245],
+      "ntp_link":                  [91,  141, 238],
+      "ntp_header":                [22,  22,  24 ],
+      "omnibox_background":        [28,  28,  30 ],
+      "omnibox_text":              [235, 235, 245],
+      "button_background":         [44,  44,  46 ]
+    },
+
+    "tints": {
+      "buttons":       [0.611, 0.55, 0.92],
+      "frame":         [-1,   -1,   -1  ],
+      "frame_inactive":[-1,   -1,    0.7],
+      "background_tab":[-1,   -1,    0.4]
+    },
+
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_tiling":    "no-repeat",
+      "ntp_logo_alternate":       1
+    },
+
+    "images": {
+      "theme_ntp_background":    "images/ntp_bg.png",
+      "theme_frame":             "images/frame.png",
+      "theme_toolbar":           "images/toolbar.png",
+      "theme_tab_background":    "images/tab_bg.png"
+    }
+  }
+}

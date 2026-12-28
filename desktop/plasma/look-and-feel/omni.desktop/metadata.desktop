@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Omni
+Comment=Omni OS — macOS-inspired desktop
+X-KDE-PluginInfo-Name=omni.desktop
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Website=https://omnios.ai
+X-KDE-PluginInfo-Author=Omni OS
+X-KDE-PluginInfo-License=MIT
+X-KDE-ServiceTypes=Plasma/LookAndFeel
+Type=Service

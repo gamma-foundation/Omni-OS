@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" ry="112" fill="url(#bg)"/>
+  <!-- Envelope body -->
+  <rect x="96" y="168" width="320" height="216" rx="16" fill="white" opacity="0.95"/>
+  <!-- Envelope flap (V shape) -->
+  <path d="M96 168 L256 284 L416 168" fill="none" stroke="url(#bg)" stroke-width="4" opacity="0.15"/>
+  <path d="M96 168 L256 284 L416 168 L416 172 L256 292 L96 172 Z" fill="#1e40af" opacity="0.12"/>
+  <!-- Bottom fold lines -->
+  <path d="M96 384 L200 280" stroke="#1e40af" stroke-width="3" opacity="0.12"/>
+  <path d="M416 384 L312 280" stroke="#1e40af" stroke-width="3" opacity="0.12"/>
+</svg>

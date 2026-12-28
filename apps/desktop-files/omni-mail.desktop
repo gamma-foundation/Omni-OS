@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Mail
+GenericName=Email Client
+Comment=Send and receive email
+Exec=kmail
+Icon=omni-mail
+Categories=Network;Email;
+Keywords=email;mail;kmail;inbox;
+StartupNotify=true
+StartupWMClass=kmail2
+MimeType=message/rfc822;x-scheme-handler/mailto;

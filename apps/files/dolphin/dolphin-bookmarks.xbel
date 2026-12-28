@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML"
+                      "http://www.python.org/topics/xml/dtds/xbel-1.0.dtd">
+<xbel version="1.0">
+  <!-- Omni OS default sidebar locations — mirrors macOS Finder sidebar -->
+  <bookmark href="file:///home/$USER">
+    <title>Home</title>
+  </bookmark>
+  <bookmark href="file:///home/$USER/Desktop">
+    <title>Desktop</title>
+  </bookmark>
+  <bookmark href="file:///home/$USER/Documents">
+    <title>Documents</title>
+  </bookmark>
+  <bookmark href="file:///home/$USER/Downloads">
+    <title>Downloads</title>
+  </bookmark>
+  <bookmark href="file:///home/$USER/Music">
+    <title>Music</title>
+  </bookmark>
+  <bookmark href="file:///home/$USER/Pictures">
+    <title>Pictures</title>
+  </bookmark>
+  <bookmark href="file:///home/$USER/Videos">
+    <title>Videos</title>
+  </bookmark>
+  <bookmark href="trash:/">
+    <title>Trash</title>
+  </bookmark>
+</xbel>

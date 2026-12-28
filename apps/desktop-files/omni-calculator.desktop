@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Calculator
+GenericName=Calculator
+Comment=Perform calculations
+Exec=kcalc
+Icon=omni-calculator
+Categories=Utility;Calculator;
+Keywords=calculator;math;calc;
+StartupNotify=true
+StartupWMClass=kcalc

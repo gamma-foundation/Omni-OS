@@ -1,0 +1,126 @@
+// Omni OS — Plymouth Boot Splash Script
+// Dark background, centered sparkle logo, dots progress indicator
+
+// ── Screen setup ──────────────────────────────────────────────────────────────
+
+screen_width  = Window.GetWidth();
+screen_height = Window.GetHeight();
+
+// ── Background ────────────────────────────────────────────────────────────────
+
+bg = Rectangle();
+bg.SetWidth(screen_width);
+bg.SetHeight(screen_height);
+bg.SetColor(0.051, 0.051, 0.059, 1.0);   // #0d0d0f
+bg.SetPosition(0, 0);
+bg.SetZ(-100);
+
+// ── Logo (sparkle ✦ drawn as polygon) ────────────────────────────────────────
+
+logo = Image("logo.png");
+
+if (logo) {
+    logo_sprite = Sprite(logo);
+    logo_w = logo.GetWidth();
+    logo_h = logo.GetHeight();
+    logo_sprite.SetPosition(
+        (screen_width  - logo_w) / 2,
+        (screen_height - logo_h) / 2 - 48,
+        10
+    );
+    logo_sprite.SetOpacity(0);
+}
+
+// ── Product name text ─────────────────────────────────────────────────────────
+
+name_image = Image.Text("Omni OS", 1.0, 1.0, 1.0, 1.0, "Inter 22");
+if (name_image) {
+    name_sprite = Sprite(name_image);
+    name_sprite.SetPosition(
+        (screen_width  - name_image.GetWidth())  / 2,
+        (screen_height - name_image.GetHeight()) / 2 + 24,
+        10
+    );
+    name_sprite.SetOpacity(0);
+}
+
+// ── Progress dots ─────────────────────────────────────────────────────────────
+
+dot_count = 5;
+dot_size  = 6;
+dot_gap   = 12;
+dots_total_w = dot_count * dot_size + (dot_count - 1) * dot_gap;
+
+dots = [];
+for (i = 0; i < dot_count; i++) {
+    dot_img = ShadowImage(Image.Text("●", 0.36, 0.55, 0.93, 0.4, "Inter 10"));
+    dot_spr = Sprite(dot_img);
+    dot_spr.SetPosition(
+        (screen_width - dots_total_w) / 2 + i * (dot_size + dot_gap),
+        screen_height / 2 + 80,
+        10
+    );
+    dots[i] = dot_spr;
+}
+
+// Active dot image (accent colour)
+dot_active_img = Image.Text("●", 0.36, 0.55, 0.93, 1.0, "Inter 10");
+
+// ── Animation state ───────────────────────────────────────────────────────────
+
+progress   = 0;
+fade_in    = 0;
+active_dot = 0;
+tick       = 0;
+
+// ── Callbacks ─────────────────────────────────────────────────────────────────
+
+fun boot_progress_cb(duration, progress_val) {
+    progress = progress_val;
+}
+
+fun refresh_cb() {
+    tick++;
+
+    // Fade in logo and name over first ~60 ticks
+    if (fade_in < 1.0) {
+        fade_in = Math.Min(1.0, fade_in + 0.018);
+        if (logo)      { logo_sprite.SetOpacity(fade_in); }
+        if (name_image){ name_sprite.SetOpacity(fade_in * 0.7); }
+    }
+
+    // Animate dots: illuminate one at a time, cycle every 18 ticks
+    if (tick % 18 == 0) {
+        active_dot = (active_dot + 1) % dot_count;
+    }
+    for (i = 0; i < dot_count; i++) {
+        if (i == active_dot) {
+            dots[i].SetImage(dot_active_img);
+        } else {
+            dots[i].SetImage(Image.Text("●", 0.36, 0.55, 0.93, 0.25, "Inter 10"));
+        }
+    }
+}
+
+Plymouth.SetBootProgressFunction(boot_progress_cb);
+Plymouth.SetRefreshFunction(refresh_cb);
+
+// ── Password prompt (disk encryption etc.) ────────────────────────────────────
+
+fun display_password_cb(prompt, bullets) {
+    local.pw_label = Image.Text(prompt,   1.0, 1.0, 1.0, 0.8, "Inter 14");
+    local.pw_dots  = Image.Text(
+        String.Multiply("● ", bullets),   0.36, 0.55, 0.93, 1.0, "Inter 14"
+    );
+
+    Sprite(pw_label).SetPosition(
+        (screen_width - pw_label.GetWidth()) / 2,
+        screen_height / 2 + 120, 20
+    );
+    Sprite(pw_dots).SetPosition(
+        (screen_width - pw_dots.GetWidth()) / 2,
+        screen_height / 2 + 148, 20
+    );
+}
+
+Plymouth.SetDisplayPasswordFunction(display_password_cb);

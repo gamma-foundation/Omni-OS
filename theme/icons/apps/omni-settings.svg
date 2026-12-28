@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#636366"/>
+      <stop offset="100%" stop-color="#3a3a3c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" ry="112" fill="url(#bg)"/>
+  <!-- Gear outer ring -->
+  <path d="M278 108 L290 140 C304 144 317 150 328 158 L362 148 L388 174 L378 208
+           C386 219 392 232 396 246 L428 258 L428 290 L396 302
+           C392 316 386 329 378 340 L388 374 L362 400 L328 390
+           C317 398 304 404 290 408 L278 440 L246 440 L234 408
+           C220 404 207 398 196 390 L162 400 L136 374 L146 340
+           C138 329 132 316 128 302 L96 290 L96 258 L128 246
+           C132 232 138 219 146 208 L136 174 L162 148 L196 158
+           C207 150 220 144 234 140 Z"
+        fill="white" opacity="0.95"/>
+  <!-- Gear centre hole -->
+  <circle cx="256" cy="274" r="60" fill="url(#bg)"/>
+</svg>

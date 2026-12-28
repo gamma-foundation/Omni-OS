@@ -1,0 +1,16 @@
+# Build artifacts
+target/
+gen/
+output/
+build/
+*.iso
+*.img
+
+# Node
+node_modules/
+
+# OS noise
+.DS_Store
+Thumbs.db
+iso/config/includes.chroot/usr/
+iso/build/

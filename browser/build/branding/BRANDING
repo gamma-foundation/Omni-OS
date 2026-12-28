@@ -1,0 +1,17 @@
+# Omni Browser — Chromium branding overrides
+# These values replace Chromium's defaults at build time.
+# Reference: src/chrome/app/theme/chromium/BRANDING
+
+COMPANY_FULLNAME=Omni OS
+COMPANY_SHORTNAME=Omni
+PRODUCT_FULLNAME=Omni Browser
+PRODUCT_SHORTNAME=Omni
+PRODUCT_EXE_NAME=omni-browser
+PRODUCT_FRAME_FULLNAME=Omni Browser Frame
+PRODUCT_FRAME_SHORTNAME=OmniFrame
+PRODUCT_FRAME_EXE_NAME=omni-browser-frame
+PRODUCT_FRAME_PACKAGE_NAME=omni-browser-frame
+HELPER_EXE_NAME=omni-browser-helper
+HELPER_BUNDLE_NAME=OmniBrowserHelper
+BUNDLE_IDENTIFIER=ai.omnios.browser
+UPDATE_URL=https://update.omnios.ai/

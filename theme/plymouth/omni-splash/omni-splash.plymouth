@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Omni Splash
+Description=Omni OS boot splash — dark, minimal, animated logo
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/omni-splash
+ScriptFile=/usr/share/plymouth/themes/omni-splash/omni-splash.script

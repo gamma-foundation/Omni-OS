@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Omni
+Comment=Omni OS Plasma Theme — dark translucent panels
+X-KDE-PluginInfo-Name=omni
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Author=Omni OS
+X-KDE-PluginInfo-License=MIT
+X-KDE-ServiceTypes=Plasma/Theme
+Type=Service

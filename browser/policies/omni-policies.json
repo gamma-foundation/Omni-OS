@@ -1,0 +1,47 @@
+{
+  "// comment": "Omni Browser — Chrome enterprise policies",
+
+  "HomepageLocation":              "chrome://newtab/",
+  "HomepageIsNewTabPage":          true,
+  "NewTabPageLocation":            "",
+
+  "DefaultSearchProviderEnabled":  true,
+  "DefaultSearchProviderName":     "Google",
+  "DefaultSearchProviderSearchURL": "https://www.google.com/search?q={searchTerms}",
+  "DefaultSearchProviderSuggestURL": "https://suggestqueries.google.com/complete/search?output=firefox&q={searchTerms}",
+  "DefaultSearchProviderIconURL":  "https://www.google.com/favicon.ico",
+
+  "MetricsReportingEnabled":       false,
+  "ChromeVariations":              1,
+  "CloudReportingEnabled":         false,
+  "SafeBrowsingEnabled":           true,
+  "SafeBrowsingExtendedReportingEnabled": false,
+
+  "NetworkPredictionOptions":      2,
+  "DnsOverHttpsMode":              "automatic",
+
+  "BackgroundModeEnabled":         false,
+  "AutofillCreditCardEnabled":     false,
+
+  "DefaultNotificationsSetting":   2,
+  "DefaultGeolocationSetting":     2,
+
+  "BookmarkBarEnabled":            false,
+  "ShowHomeButton":                false,
+
+  "BrowserSignin":                 1,
+  "SyncDisabled":                  false,
+
+  "HideWebStoreIcon":              false,
+
+  "ExtensionInstallBlocklist":     [],
+  "ExtensionInstallAllowlist":     [],
+
+  "PasswordManagerEnabled":        true,
+
+  "SpellCheckServiceEnabled":      false,
+
+  "PrintingEnabled":               true,
+
+  "BuiltInDnsClientEnabled":       true
+}

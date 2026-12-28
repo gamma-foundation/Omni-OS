@@ -1,0 +1,99 @@
+/* Omni Launcher — Spotlight-style, Omni OS palette */
+
+:root {
+  --bg:        rgba(30, 30, 36, 0.92);
+  --card:      rgba(255, 255, 255, 0.06);
+  --border:    rgba(255, 255, 255, 0.10);
+  --text:      #ebebf5;
+  --dim:       #8e8e9a;
+  --accent:    #5b8dee;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  background: transparent;
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+  color: var(--text);
+  overflow: hidden;
+  user-select: none;
+}
+
+#panel {
+  margin: 0 auto;
+  width: 660px;
+  max-height: 460px;
+  background: var(--bg);
+  backdrop-filter: blur(30px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+#search-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+#glyph { font-size: 20px; color: var(--dim); }
+
+#search {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-size: 20px;
+  font-family: inherit;
+}
+#search::placeholder { color: var(--dim); }
+
+#results { overflow-y: auto; padding: 8px; }
+
+.section {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--dim);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 10px 12px 4px;
+}
+
+.result {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.result.selected, .result:hover { background: var(--card); }
+
+.result .icon {
+  width: 34px; height: 34px;
+  border-radius: 8px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.result .meta { flex: 1; min-width: 0; }
+.result .name { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.result .sub  { font-size: 11px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.result .path { font-size: 11px; color: var(--dim); font-family: "JetBrains Mono", monospace; }
+
+.empty { padding: 22px; text-align: center; color: var(--dim); font-size: 13px; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }

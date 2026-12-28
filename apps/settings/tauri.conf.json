@@ -1,0 +1,58 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Omni Settings",
+  "version": "1.0.0",
+  "identifier": "ai.omnios.settings",
+  "build": {
+    "frontendDist": "../ui",
+    "devUrl": "http://localhost:1421",
+    "beforeDevCommand": "",
+    "beforeBuildCommand": ""
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "settings",
+        "title": "Omni Settings",
+        "width": 1040,
+        "height": 660,
+        "minWidth": 880,
+        "minHeight": 560,
+        "resizable": true,
+        "fullscreen": false,
+        "decorations": true,
+        "transparent": false,
+        "center": true,
+        "theme": "Dark"
+      }
+    ],
+    "security": {
+      "csp": null,
+      "assetProtocol": {
+        "enable": true,
+        "scope": ["$HOME/.face"]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png"
+    ],
+    "category": "Settings",
+    "shortDescription": "macOS-style system settings for Omni OS",
+    "longDescription": "Omni Settings is the macOS-style settings app for Omni OS. It covers Network, VPN and login items natively, with direct links into the deeper Plasma modules.",
+    "copyright": "© 2024 Omni OS Project",
+    "resources": [],
+    "linux": {
+      "deb": {
+        "depends": [],
+        "files": {}
+      }
+    }
+  }
+}

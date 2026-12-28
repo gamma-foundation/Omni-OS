@@ -1,0 +1,49 @@
+[package]
+name    = "omni-assistant"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "omni-assistant"
+path = "src/main.rs"
+
+[dependencies]
+tauri = { version = "2", features = [
+    "tray-icon",
+    "image-png",
+] }
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-shell = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-http = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-autostart = "2"
+
+serde       = { version = "1", features = ["derive"] }
+serde_json  = "1"
+tokio       = { version = "1", features = ["full"] }
+reqwest     = { version = "0.12", features = ["json", "stream"] }
+futures     = "0.3"
+shellexpand = "3"
+anyhow      = "1"
+tracing     = "0.1"
+tracing-subscriber = "0.3"
+base64      = "0.22"
+dirs        = "5"
+which       = "6"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+xcb         = { version = "1", features = ["composite"], optional = true }
+x11rb       = { version = "0.13", optional = true }
+
+[features]
+default    = ["x11-support"]
+x11-support = ["xcb", "x11rb"]
+
+[profile.release]
+opt-level = 3
+lto       = true
+codegen-units = 1
+strip     = true

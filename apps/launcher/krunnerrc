@@ -1,0 +1,35 @@
+[General]
+# KRunner = advanced runner, now on Alt+F2.
+# Meta+Space (primary Spotlight-style launcher) belongs to Omni Launcher.
+activateWhenTypingOnDesktop=false
+historyEnabled=true
+retainPriorSearch=false
+freeFloating=true
+
+[Plugins]
+# Enabled runners
+appshortcutsEnabled=true
+applicationsEnabled=true
+bookmarksEnabled=false
+browserhistoryEnabled=false
+calculatorEnabled=true
+colorEnabled=true
+dateEnabled=true
+desktopEnabled=true
+helprunnerEnabled=false
+katesessionsEnabled=false
+konsoleprofilesEnabled=true
+krunner_kwinEnabled=true
+krunner_systemsettingsEnabled=true
+locationsEnabled=true
+plasma-desktopEnabled=true
+recentdocumentsEnabled=true
+servicesEnabled=true
+shellEnabled=true
+spellcheckEnabled=false
+unitconverterEnabled=true
+webshortcutsEnabled=true
+windowedwidgetsEnabled=false
+
+[PlasmaRunnerManager]
+migrated=true

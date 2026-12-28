@@ -1,0 +1,25 @@
+[Desktop Entry]
+DefaultProfile=omni.profile
+
+[FileLocation]
+scrollbackUseSystemLocation=true
+
+[KonsoleWindow]
+RememberWindowSize=true
+ShowMenuBarByDefault=false
+ShowWindowTitleOnTitleBar=true
+UseSingleInstance=false
+
+[MainWindow]
+MenuBar=Disabled
+StatusBar=Disabled
+ToolBarsMovable=Disabled
+
+[TabBar]
+CloseTabButton=None
+CloseTabOnMiddleMouseButton=true
+ExpandTabWidth=false
+NewTabBehavior=PutNewTabAtTheEnd
+TabBarPosition=Top
+TabBarVisibility=ShowTabBarWhenNeeded
+TabBarStyleSheet=QTabBar::tab { background: #1c1c1e; color: #a0a0b0; border: none; padding: 6px 16px; font-family: Inter; font-size: 12px; } QTabBar::tab:selected { color: #ffffff; border-bottom: 2px solid #5b8dee; background: #1c1c1e; } QTabBar { background: #111114; border-bottom: 1px solid #1e1e2a; }

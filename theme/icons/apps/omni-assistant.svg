@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0d9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" ry="112" fill="url(#bg)"/>
+  <!-- Four-pointed star / sparkle -->
+  <path d="M256 120
+           C256 120 268 196 296 224
+           C324 252 400 256 400 256
+           C400 256 324 260 296 288
+           C268 316 256 392 256 392
+           C256 392 244 316 216 288
+           C188 260 112 256 112 256
+           C112 256 188 252 216 224
+           C244 196 256 120 256 120 Z"
+        fill="url(#spark)"/>
+  <!-- Small secondary sparkle top-right -->
+  <path d="M360 136
+           C360 136 364 158 374 168
+           C384 178 406 180 406 180
+           C406 180 384 182 374 192
+           C364 202 360 224 360 224
+           C360 224 356 202 346 192
+           C336 182 314 180 314 180
+           C314 180 336 178 346 168
+           C356 158 360 136 360 136 Z"
+        fill="white" opacity="0.6"/>
+</svg>

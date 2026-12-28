@@ -1,0 +1,13 @@
+#!/bin/sh
+# Omni OS — install the arch-appropriate Linux kernel
+set -e
+ARCH="$(dpkg --print-architecture)"
+case "$ARCH" in
+    amd64)
+        apt-get install -y --no-install-recommends linux-image-amd64 linux-headers-amd64 || true
+        ;;
+    arm64)
+        apt-get install -y --no-install-recommends linux-image-arm64 linux-headers-arm64 || true
+        ;;
+esac
+exit 0

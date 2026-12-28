@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Omni OS — LibreOffice colour palette
+  Install to: ~/.config/libreoffice/4/user/config/omni-palette.soc
+-->
+<ooo:color-table
+  xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+  xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:svg="http://www.w3.org/2000/svg"
+  xmlns:ooo="http://openoffice.org/2004/office">
+
+  <!-- Omni Accent -->
+  <draw:color draw:name="Omni Blue"    draw:color="#5b8dee"/>
+  <draw:color draw:name="Omni Purple"  draw:color="#a855f7"/>
+  <draw:color draw:name="Omni Teal"    draw:color="#0891b2"/>
+
+  <!-- Omni Semantic -->
+  <draw:color draw:name="Success"      draw:color="#30d158"/>
+  <draw:color draw:name="Warning"      draw:color="#ffd60a"/>
+  <draw:color draw:name="Danger"       draw:color="#ff453a"/>
+
+  <!-- Omni Neutrals -->
+  <draw:color draw:name="Background"   draw:color="#1c1c1e"/>
+  <draw:color draw:name="Surface"      draw:color="#2c2c2e"/>
+  <draw:color draw:name="Surface 2"    draw:color="#3a3a3c"/>
+  <draw:color draw:name="Border"       draw:color="#48484a"/>
+  <draw:color draw:name="Text"         draw:color="#ebebf5"/>
+  <draw:color draw:name="Text Dim"     draw:color="#8e8e93"/>
+  <draw:color draw:name="White"        draw:color="#ffffff"/>
+  <draw:color draw:name="Black"        draw:color="#000000"/>
+
+  <!-- Document colours -->
+  <draw:color draw:name="Doc White"    draw:color="#f5f5f7"/>
+  <draw:color draw:name="Doc Gray 1"   draw:color="#e5e5ea"/>
+  <draw:color draw:name="Doc Gray 2"   draw:color="#c7c7cc"/>
+  <draw:color draw:name="Doc Gray 3"   draw:color="#8e8e93"/>
+  <draw:color draw:name="Doc Blue"     draw:color="#0a84ff"/>
+  <draw:color draw:name="Doc Green"    draw:color="#30d158"/>
+  <draw:color draw:name="Doc Orange"   draw:color="#ff9f0a"/>
+  <draw:color draw:name="Doc Red"      draw:color="#ff453a"/>
+  <draw:color draw:name="Doc Pink"     draw:color="#ff375f"/>
+  <draw:color draw:name="Doc Yellow"   draw:color="#ffd60a"/>
+
+</ooo:color-table>

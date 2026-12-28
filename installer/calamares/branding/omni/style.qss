@@ -1,0 +1,230 @@
+/* Omni OS — Calamares Branding Stylesheet */
+
+/* Global styles */
+QWidget {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    color: #ebebf5;
+    background-color: #0d0d0f;
+}
+
+/* Sidebar */
+QTreeView {
+    background-color: #0d0d0f;
+    color: #a0a0b0;
+    border: none;
+    padding: 20px;
+    font-size: 15px;
+}
+
+QTreeView::item {
+    height: 50px;
+    padding-left: 10px;
+}
+
+QTreeView::item:selected {
+    background-color: rgba(91, 141, 238, 0.15);
+    color: #5b8dee;
+    font-weight: 600;
+}
+
+QTreeView::item:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Main content area */
+QStackedWidget {
+    background-color: #141418;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #5b8dee;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 600;
+    min-width: 120px;
+}
+
+QPushButton:hover {
+    background-color: #6a99f0;
+}
+
+QPushButton:pressed {
+    background-color: #4a7de0;
+}
+
+QPushButton:disabled {
+    background-color: #2a2a30;
+    color: #505060;
+}
+
+/* Navigation buttons (back/next) */
+QPushButton#BackButton {
+    background-color: transparent;
+    color: #a0a0b0;
+    border: 1px solid #2a2a30;
+}
+
+QPushButton#BackButton:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #ebebf5;
+}
+
+/* Input fields */
+QLineEdit, QComboBox, QSpinBox {
+    background-color: #1a1a20;
+    border: 1px solid #2a2a30;
+    border-radius: 8px;
+    padding: 10px 14px;
+    color: #ebebf5;
+    selection-background-color: #5b8dee;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus {
+    border-color: #5b8dee;
+}
+
+QLineEdit:hover, QComboBox:hover, QSpinBox:hover {
+    border-color: #3a3a40;
+}
+
+/* Labels */
+QLabel {
+    color: #ebebf5;
+    background-color: transparent;
+}
+
+QLabel#DescriptionLabel {
+    color: #a0a0b0;
+    font-size: 13px;
+}
+
+/* Group boxes */
+QGroupBox {
+    background-color: #1a1a20;
+    border: 1px solid #2a2a30;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding-top: 10px;
+    font-weight: 600;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 15px;
+    padding: 0 8px;
+    color: #5b8dee;
+}
+
+/* Checkboxes and radio buttons */
+QCheckBox, QRadioButton {
+    spacing: 10px;
+    color: #ebebf5;
+}
+
+QCheckBox::indicator, QRadioButton::indicator {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    border: 2px solid #3a3a40;
+    background-color: #1a1a20;
+}
+
+QCheckBox::indicator:checked, QRadioButton::indicator:checked {
+    background-color: #5b8dee;
+    border-color: #5b8dee;
+}
+
+QCheckBox::indicator:hover, QRadioButton::indicator:hover {
+    border-color: #5b8dee;
+}
+
+/* Lists */
+QListView {
+    background-color: #1a1a20;
+    border: 1px solid #2a2a30;
+    border-radius: 8px;
+    outline: none;
+}
+
+QListView::item {
+    padding: 10px;
+    border-radius: 6px;
+    margin: 2px 6px;
+}
+
+QListView::item:selected {
+    background-color: rgba(91, 141, 238, 0.2);
+    color: #ebebf5;
+}
+
+QListView::item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    background-color: #1a1a20;
+    width: 10px;
+    border-radius: 5px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #3a3a40;
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #4a4a50;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+/* Progress bar */
+QProgressBar {
+    background-color: #1a1a20;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    color: #a0a0b0;
+    height: 8px;
+}
+
+QProgressBar::chunk {
+    background-color: #5b8dee;
+    border-radius: 5px;
+}
+
+/* Tooltips */
+QToolTip {
+    background-color: #1a1a20;
+    color: #ebebf5;
+    border: 1px solid #2a2a30;
+    border-radius: 6px;
+    padding: 6px 10px;
+}
+
+/* Welcome page specific */
+#WelcomePage {
+    background-color: #0d0d0f;
+}
+
+#WelcomePage QLabel#TitleLabel {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+#WelcomePage QLabel#SubtitleLabel {
+    font-size: 16px;
+    color: #a0a0b0;
+    line-height: 1.6;
+}

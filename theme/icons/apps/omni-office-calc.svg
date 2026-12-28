@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" ry="112" fill="url(#bg)"/>
+  <!-- Spreadsheet page -->
+  <rect x="128" y="96" width="208" height="272" rx="14" fill="white" opacity="0.95"/>
+  <!-- Column header row -->
+  <rect x="128" y="96" width="208" height="36" rx="14" fill="#14532d" opacity="0.18"/>
+  <rect x="128" y="110" width="208" height="22" fill="#14532d" opacity="0.18"/>
+  <!-- Grid lines vertical -->
+  <line x1="196" y1="132" x2="196" y2="368" stroke="#14532d" stroke-width="2" opacity="0.12"/>
+  <line x1="264" y1="132" x2="264" y2="368" stroke="#14532d" stroke-width="2" opacity="0.12"/>
+  <!-- Grid lines horizontal -->
+  <line x1="128" y1="172" x2="336" y2="172" stroke="#14532d" stroke-width="2" opacity="0.12"/>
+  <line x1="128" y1="212" x2="336" y2="212" stroke="#14532d" stroke-width="2" opacity="0.12"/>
+  <line x1="128" y1="252" x2="336" y2="252" stroke="#14532d" stroke-width="2" opacity="0.12"/>
+  <line x1="128" y1="292" x2="336" y2="292" stroke="#14532d" stroke-width="2" opacity="0.12"/>
+  <!-- X badge -->
+  <circle cx="320" cy="336" r="72" fill="url(#bg)"/>
+  <text x="320" y="358" font-family="Inter,sans-serif" font-size="72" font-weight="800"
+        fill="white" text-anchor="middle">X</text>
+</svg>

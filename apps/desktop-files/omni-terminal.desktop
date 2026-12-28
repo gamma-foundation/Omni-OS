@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Terminal
+GenericName=Terminal Emulator
+Comment=Command line interface
+Exec=konsole
+Icon=omni-terminal
+Categories=System;TerminalEmulator;
+Keywords=terminal;console;shell;command;
+StartupNotify=true
+StartupWMClass=konsole
+MimeType=

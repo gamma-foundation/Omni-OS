@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Tab</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+
+  <!-- Background canvas for subtle animated gradient -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- ── Main layout ────────────────────────────────────────── -->
+  <main class="container">
+
+    <!-- Clock + date -->
+    <section class="clock-section">
+      <div id="clock" class="clock">00:00</div>
+      <div id="date"  class="date">Monday, January 1</div>
+    </section>
+
+    <!-- Search bar -->
+    <section class="search-section">
+      <form id="searchForm" class="search-form" autocomplete="off">
+        <div class="search-bar">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none">
+            <circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M13 13l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <input
+            id="searchInput"
+            type="text"
+            class="search-input"
+            placeholder="Search or enter address"
+            autofocus
+            spellcheck="false"
+          >
+          <kbd class="search-hint" id="searchHint"></kbd>
+        </div>
+      </form>
+    </section>
+
+    <!-- Quick shortcuts -->
+    <section class="shortcuts-section">
+      <div class="shortcuts-grid" id="shortcutsGrid">
+        <!-- Populated by JS from chrome.topSites + pinned defaults -->
+      </div>
+      <button class="add-shortcut-btn" id="addShortcutBtn" title="Add shortcut">
+        <svg viewBox="0 0 20 20" fill="none">
+          <path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </section>
+
+  </main>
+
+  <!-- Add shortcut modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="addModal">
+      <h3 class="modal-title">Add shortcut</h3>
+      <label class="modal-label">Name
+        <input type="text" id="modalName" class="modal-input" placeholder="e.g. GitHub">
+      </label>
+      <label class="modal-label">URL
+        <input type="text" id="modalUrl" class="modal-input" placeholder="https://github.com">
+      </label>
+      <div class="modal-actions">
+        <button class="btn-cancel" id="modalCancel">Cancel</button>
+        <button class="btn-primary" id="modalSave">Add</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="newtab.js"></script>
+</body>
+</html>

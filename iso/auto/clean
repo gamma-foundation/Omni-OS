@@ -1,0 +1,5 @@
+#!/bin/sh
+# Omni OS — live-build clean
+
+set -e
+lb clean noauto "${@}"

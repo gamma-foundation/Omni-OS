@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Calendar
+GenericName=Calendar
+Comment=Manage your schedule
+Exec=gnome-calendar
+Icon=omni-calendar
+Categories=Utility;Calendar;
+Keywords=calendar;schedule;events;appointments;
+StartupNotify=true
+StartupWMClass=gnome-calendar

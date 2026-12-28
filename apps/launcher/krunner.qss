@@ -1,0 +1,88 @@
+/*
+ * Omni OS — KRunner (Spotlight) Stylesheet
+ * Applied via Kvantum or KRunner theme override
+ */
+
+/* Main popup window */
+#background {
+    background-color: rgba(22, 22, 26, 0.92);
+    border-radius:    14px;
+    border:           1px solid rgba(255,255,255,0.10);
+}
+
+/* Search input field */
+#searchField {
+    background-color: transparent;
+    border:           none;
+    font-family:      Inter, sans-serif;
+    font-size:        20px;
+    font-weight:      300;
+    color:            #ffffff;
+    padding:          20px 20px 12px 20px;
+    letter-spacing:   -0.3px;
+}
+
+#searchField::placeholder {
+    color: rgba(235,235,245,0.35);
+}
+
+/* Separator between search bar and results */
+#queryField QFrame[frameShape="4"],
+#queryField QFrame[frameShape="5"] {
+    background-color: rgba(255,255,255,0.08);
+    max-height:       1px;
+    border:           none;
+}
+
+/* Results list */
+QListView {
+    background-color: transparent;
+    border:           none;
+    padding:          6px 8px;
+}
+
+/* Individual result row */
+QListView::item {
+    background-color: transparent;
+    border-radius:    9px;
+    padding:          8px 12px;
+    margin:           1px 0;
+    color:            #ebebf5;
+    font-family:      Inter, sans-serif;
+    font-size:        14px;
+}
+
+QListView::item:hover {
+    background-color: rgba(255,255,255,0.07);
+}
+
+QListView::item:selected {
+    background-color: rgba(91,141,238,0.28);
+    color:            #ffffff;
+}
+
+/* Result title */
+#title {
+    font-family:  Inter;
+    font-size:    14px;
+    font-weight:  500;
+    color:        #ebebf5;
+}
+
+/* Result subtitle / path */
+#subtext {
+    font-family:  Inter;
+    font-size:    12px;
+    color:        rgba(235,235,245,0.55);
+}
+
+/* Category label */
+#categoryHeader {
+    font-family:    Inter;
+    font-size:      11px;
+    font-weight:    600;
+    color:          rgba(235,235,245,0.40);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding:        6px 12px 2px 12px;
+}

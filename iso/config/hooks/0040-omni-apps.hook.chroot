@@ -1,0 +1,35 @@
+#!/bin/sh
+# Omni OS — ISO build hook: Tauri apps (Settings + Launcher)
+# Runs inside the live-build chroot as root. Builds the Tauri apps and
+# installs their binaries + desktop entries into the ISO. Best-effort: if the
+# Rust toolchain is unavailable the ISO still builds, and the apps can be
+# installed post-install via apps/settings/install-settings.sh and
+# apps/launcher/install-launcher.sh.
+
+set -e
+
+REPO_ROOT="/omni-src"
+export PATH="/root/.cargo/bin:$PATH"
+
+if ! command -v cargo >/dev/null 2>&1; then
+    echo "0040-omni-apps: cargo not found in chroot — skipping Tauri app builds"
+    exit 0
+fi
+
+for app in settings launcher; do
+    APP_DIR="$REPO_ROOT/apps/$app"
+    BIN="omni-$app"
+    if [ -f "$APP_DIR/Cargo.toml" ]; then
+        echo "0040-omni-apps: building $BIN…"
+        (cd "$APP_DIR" && cargo build --release --offline 2>/dev/null) \
+            || (cd "$APP_DIR" && cargo build --release) || {
+            echo "0040-omni-apps: $BIN build failed — skipping"
+            continue
+        }
+        install -m 755 "$APP_DIR/target/release/$BIN" "/usr/local/bin/$BIN"
+        echo "0040-omni-apps: installed /usr/local/bin/$BIN"
+    fi
+done
+
+# Desktop entries come from apps/desktop-files/ via the chroot includes.
+exit 0

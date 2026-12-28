@@ -1,0 +1,137 @@
+# Omni OS — KWin Configuration
+# macOS-like window management behaviour
+
+[Compositing]
+AnimationSpeed=3
+Backend=OpenGL
+Enabled=true
+GLCore=true
+GLPreferBufferSwap=a
+GLTextureFilter=2
+HiddenPreviews=5
+OpenGLIsUnsafe=false
+WindowThumbnailPolicy=1
+# Blur effect for panels and menus (frosted glass)
+Plugins=blurEnabled=true,contrastEnabled=true,fadeEnabled=true,kwin4_effect_fadedesktopEnabled=false,kwin4_effect_loginEnabled=true,kwin4_effect_logoutEnabled=true,kwin4_effect_maximizeEnabled=true,kwin4_effect_morphingpopupsEnabled=true,kwin4_effect_squashEnabled=false,kwin4_effect_wavyEnabled=false,overviewEnabled=true,roundcornersEnabled=true,slideEnabled=true,slidingpopupsEnabled=true,wobblywindowsEnabled=false,zoomEnabled=true
+
+[Desktops]
+Id_1=Desktop_1
+Name_1=Desktop 1
+Number=1
+Rows=1
+
+[Effect-blur]
+BlurStrength=10
+NoiseStrength=2
+
+[Effect-overview]
+BorderActivate=9
+
+[Effect-slide]
+HorizontalGap=0
+SlideBackground=true
+
+[Effect-wobblywindows]
+Drag=85
+Stiffness=10
+WobblynessLevel=3
+
+[ElectricBorders]
+Bottom=None
+BottomLeft=None
+BottomRight=None
+Left=None
+Right=None
+Top=None
+TopLeft=ApplicationLauncher
+TopRight=None
+
+[ModifierOnlyShortcuts]
+Meta=org.kde.plasmashell,/PlasmaShell,org.kde.PlasmaShell,activateLauncherMenu,
+
+[MouseBindings]
+CommandActiveTitlebar1=Raise
+CommandActiveTitlebar2=Nothing
+CommandActiveTitlebar3=Operations menu
+CommandAllKey=Meta
+CommandAllWheel=Nothing
+CommandAll1=Move
+CommandAll2=Toggle raise and lower
+CommandAll3=Resize
+CommandDesktop1=Nothing
+CommandDesktop2=Nothing
+CommandDesktop3=Nothing
+CommandInactiveTitlebar1=Activate and raise
+CommandInactiveTitlebar2=Nothing
+CommandInactiveTitlebar3=Operations menu
+CommandTitlebarWheel=Nothing
+CommandWindow1=Activate, raise and pass click
+CommandWindow2=Activate and pass click
+CommandWindow3=Activate and pass click
+CommandWindowWheel=Scroll
+
+[Plugins]
+blurEnabled=true
+contrastEnabled=true
+kwin4_effect_fadeEnabled=true
+kwin4_effect_loginEnabled=true
+kwin4_effect_logoutEnabled=true
+kwin4_effect_maximizeEnabled=true
+kwin4_effect_morphingpopupsEnabled=true
+overviewEnabled=true
+roundcornersEnabled=true
+slideEnabled=true
+slidingpopupsEnabled=true
+wobblywindowsEnabled=false
+zoomEnabled=true
+# Bouncing animation when launching apps (macOS Dock bounce)
+kwin4_effect_bounceEnabled=true
+
+[Script-roundcorners]
+# Rounded corners for all windows — macOS-style 10px radius
+Radius=10
+OutlineWidth=0
+OutlineColor=0,0,0,0
+
+[TabBox]
+ActivateAll=false
+ApplicationsMode=0
+BorderActivate=9
+BorderAlternativeActivate=9
+DesktopMode=1
+HighlightWindows=true
+LayoutName=thumbnail_grid
+MinimizeMode=1
+MultiScreenMode=0
+ShowDesktop=false
+
+[Windows]
+# Window buttons: Close, Minimize, Maximize on the LEFT (macOS)
+Placement=Smart
+BorderlessMaximizedWindows=true
+ActiveMouseScreen=false
+AutoRaise=false
+AutoRaiseInterval=0
+DelayFocusInterval=0
+FocusPolicy=ClickToFocus
+FocusStealingPreventionLevel=1
+HideUtilityWindowsForInactive=true
+InactiveTabsSkipTaskbar=false
+MaximizeButtonLeftClick=Maximize
+MaximizeButtonMiddleClick=MaximizeVertical
+MaximizeButtonRightClick=MaximizeHorizontal
+RollOverDesktops=false
+SeparateScreenFocus=false
+SnapOnlyWhenOverlapping=false
+TitlebarDoubleClickCommand=Maximize
+Unmanaged=true
+
+[org.kde.kdecoration2]
+# Breeze decoration configured to look like macOS
+ButtonsOnLeft=XIA
+ButtonsOnRight=
+library=org.kde.breeze
+theme=
+
+[Tiling]
+enabled=false

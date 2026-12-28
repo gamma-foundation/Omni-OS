@@ -1,0 +1,98 @@
+# Omni OS — Desktop environment packages
+
+# ── Display server ────────────────────────────────────────────────────────────
+xorg
+xserver-xorg
+x11-xserver-utils
+xwayland
+
+# ── KDE Plasma ────────────────────────────────────────────────────────────────
+kde-plasma-desktop
+plasma-workspace
+plasma-nm
+plasma-pa
+plasma-thunderbolt
+plasma-disks
+plasma-systemmonitor
+kscreen
+powerdevil
+kde-config-gtk-style
+kde-config-gtk-style-preview
+kde-config-sddm
+sddm
+sddm-theme-breeze
+kwin-x11
+kwin-wayland
+kwayland-integration
+xdg-desktop-portal-kde
+
+# ── KDE applications ─────────────────────────────────────────────────────────
+dolphin
+konsole
+kate
+kcalc
+gwenview
+# spectacle  ← not in Debian bookworm; screenshots via Spectacle come from
+#              the kde-standard set or install `flameshot` as fallback
+flameshot
+ark
+okular
+elisa
+kmail
+korganizer
+kdeconnect
+kdialog
+kcolorchooser
+kruler
+
+# ── Theme + styling ───────────────────────────────────────────────────────────
+qt5-style-kvantum
+breeze
+breeze-gtk-theme
+papirus-icon-theme
+qt5ct
+
+# ── LibreOffice ───────────────────────────────────────────────────────────────
+libreoffice-writer
+libreoffice-calc
+libreoffice-impress
+libreoffice-draw
+libreoffice-style-breeze
+libreoffice-gtk3
+# libreoffice-kde ← no arm64 candidate in bookworm; cosmetic Qt integration
+libreoffice-l10n-en-us
+
+# ── Browser (ungoogled-chromium via external repo, see hook) ─────────────────
+# ungoogled-chromium   ← installed by 0020-browser.hook.chroot
+
+# ── Media ─────────────────────────────────────────────────────────────────────
+vlc
+ffmpeg
+gstreamer1.0-plugins-base
+gstreamer1.0-plugins-good
+gstreamer1.0-plugins-bad
+gstreamer1.0-plugins-ugly
+gstreamer1.0-libav
+gstreamer1.0-vaapi
+
+# ── Assistant runtime ─────────────────────────────────────────────────────────
+# omni-assistant        ← installed by 0030-assistant.hook.chroot
+xdotool
+xclip
+scrot
+libwebkit2gtk-4.1-0
+
+# ── Plymouth ─────────────────────────────────────────────────────────────────
+plymouth
+plymouth-themes
+
+# ── GNOME Calendar (clean minimal calendar) ───────────────────────────────────
+gnome-calendar
+
+# ── System integration ────────────────────────────────────────────────────────
+gnome-keyring
+libsecret-1-0
+libpam-gnome-keyring
+polkit-kde-agent-1
+# kdesu  ← removed in Debian bookworm; kde-cli-tools provides kdesu
+kde-cli-tools

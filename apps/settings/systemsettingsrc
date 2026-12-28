@@ -1,0 +1,13 @@
+[General]
+StartInApplicationsModule=true
+systemsettings_sidebar_mode=true
+
+[MainWindow]
+MenuBar=Disabled
+StatusBar=Disabled
+ToolBar=Enabled
+Width=900
+Height=620
+
+[systemsettings_sidebar_mode]
+HighlightChanges=true

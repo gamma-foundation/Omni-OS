@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Files
+GenericName=File Manager
+Comment=Browse and manage your files
+Exec=dolphin %u
+Icon=omni-files
+Categories=System;FileManager;
+Keywords=files;folder;manager;finder;
+StartupNotify=true
+StartupWMClass=dolphin
+MimeType=inode/directory;

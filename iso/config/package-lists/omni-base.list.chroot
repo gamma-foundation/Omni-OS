@@ -1,0 +1,96 @@
+# Omni OS — Base system packages
+# Installed in chroot during live-build
+
+# ── Kernel & firmware ───────────────────────────────────────────────────────
+# Kernel is arch-specific — installed by 0055-kernel.hook.chroot
+# linux-image-amd64
+# linux-headers-amd64
+firmware-linux
+firmware-linux-nonfree
+firmware-misc-nonfree
+firmware-iwlwifi
+firmware-amd-graphics
+firmware-realtek
+# CPU microcode is arch-specific (amd64-only) — installed by
+# 0050-microcode.hook.chroot when available
+# amd64-microcode
+# intel-microcode
+
+# ── Core system ─────────────────────────────────────────────────────────────
+systemd
+systemd-sysv
+dbus
+policykit-1
+sudo
+udev
+apt
+apt-utils
+dpkg
+base-files
+bash
+coreutils
+util-linux
+mount
+e2fsprogs
+btrfs-progs
+xfsprogs
+dosfstools
+ntfs-3g
+parted
+gparted
+
+# ── Network ─────────────────────────────────────────────────────────────────
+network-manager
+network-manager-gnome
+wpasupplicant
+iwd
+curl
+wget
+ca-certificates
+openssh-client
+avahi-daemon
+libnss-mdns
+
+# ── Bluetooth ────────────────────────────────────────────────────────────────
+bluez
+bluez-tools
+bluetooth
+
+# ── Audio ────────────────────────────────────────────────────────────────────
+pipewire
+pipewire-pulse
+pipewire-alsa
+wireplumber
+pavucontrol
+
+# ── Printing ─────────────────────────────────────────────────────────────────
+cups
+cups-filters
+system-config-printer
+
+# ── Fonts ────────────────────────────────────────────────────────────────────
+fonts-inter
+fonts-jetbrains-mono
+fonts-noto
+fonts-noto-color-emoji
+fonts-liberation
+fontconfig
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+zip
+unzip
+tar
+gzip
+xz-utils
+p7zip-full
+xdg-utils
+xdg-user-dirs
+desktop-file-utils
+shared-mime-info
+pciutils
+usbutils
+lshw
+htop
+nano
+less
+man-db

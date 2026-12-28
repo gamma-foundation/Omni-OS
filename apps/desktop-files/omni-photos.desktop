@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Photos
+GenericName=Photo Viewer
+Comment=View and organise your photos
+Exec=gwenview %U
+Icon=omni-photos
+Categories=Graphics;Viewer;
+Keywords=photos;images;pictures;viewer;gallery;
+StartupNotify=true
+StartupWMClass=gwenview
+MimeType=image/jpeg;image/png;image/gif;image/webp;image/tiff;image/bmp;image/heic;image/avif;

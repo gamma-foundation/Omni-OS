@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Omni Settings
+GenericName=System Settings
+Comment=macOS-style settings for Omni OS
+Exec=omni-settings
+Icon=omni-settings
+Terminal=false
+Categories=Qt;KDE;Settings;
+Keywords=settings;system;preferences;configuration;
+StartupNotify=true
+StartupWMClass=omni-settings

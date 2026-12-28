@@ -1,0 +1,376 @@
+/*
+ * Omni OS — GTK 3 Theme
+ * macOS-inspired dark style for GTK apps (Nautilus, Firefox, etc.)
+ */
+
+/* ── Variables ────────────────────────────────────────────────────────────── */
+
+@define-color bg_color            #1c1c1e;
+@define-color bg_alt_color        #2c2c2e;
+@define-color surface_color       #3a3a3c;
+@define-color surface_alt_color   #48484a;
+@define-color border_color        rgba(255,255,255,0.08);
+@define-color accent_color        #5b8dee;
+@define-color accent_dark_color   #4a7de0;
+@define-color text_color          #ebebf5;
+@define-color text_dim_color      rgba(235,235,245,0.60);
+@define-color text_disabled_color rgba(235,235,245,0.30);
+@define-color destructive_color   #ff453a;
+@define-color success_color       #30d158;
+@define-color warning_color       #ffd60a;
+@define-color shadow_color        rgba(0,0,0,0.6);
+
+/* ── Base ─────────────────────────────────────────────────────────────────── */
+
+* {
+    font-family:  Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size:    13px;
+    -gtk-icon-style: regular;
+}
+
+window,
+.background {
+    background-color: @bg_color;
+    color:            @text_color;
+}
+
+/* ── Header bar (macOS titlebar feel) ─────────────────────────────────────── */
+
+headerbar {
+    background-color: @bg_alt_color;
+    border-bottom:    1px solid @border_color;
+    padding:          0 8px;
+    min-height:       38px;
+    box-shadow:       none;
+}
+
+headerbar .title {
+    font-weight: 600;
+    font-size:   13px;
+    color:       @text_color;
+}
+
+headerbar .subtitle {
+    font-size: 11px;
+    color:     @text_dim_color;
+}
+
+/* Traffic-light window buttons (close/min/max) */
+headerbar button.titlebutton {
+    min-width:     14px;
+    min-height:    14px;
+    padding:       0;
+    margin:        0 3px;
+    border-radius: 50%;
+    border:        none;
+    box-shadow:    none;
+    background:    @surface_color;
+}
+
+headerbar button.titlebutton.close   { background: #ff5f57; }
+headerbar button.titlebutton.minimize { background: #febc2e; }
+headerbar button.titlebutton.maximize { background: #28c840; }
+
+headerbar button.titlebutton:hover.close    { background: #ff4242; }
+headerbar button.titlebutton:hover.minimize { background: #e0a020; }
+headerbar button.titlebutton:hover.maximize { background: #1ea832; }
+
+/* ── Buttons ──────────────────────────────────────────────────────────────── */
+
+button {
+    background-color: @bg_alt_color;
+    border:           1px solid @border_color;
+    border-radius:    8px;
+    padding:          6px 14px;
+    color:            @text_color;
+    box-shadow:       none;
+    transition:       background-color 120ms ease, border-color 120ms ease;
+}
+
+button:hover {
+    background-color: @surface_color;
+    border-color:     rgba(255,255,255,0.12);
+}
+
+button:active,
+button:checked {
+    background-color: @accent_color;
+    border-color:     @accent_color;
+    color:            white;
+}
+
+button.suggested-action {
+    background-color: @accent_color;
+    border-color:     @accent_color;
+    color:            white;
+    font-weight:      600;
+}
+
+button.suggested-action:hover {
+    background-color: shade(@accent_color, 1.1);
+}
+
+button.destructive-action {
+    background-color: @destructive_color;
+    border-color:     @destructive_color;
+    color:            white;
+}
+
+button:disabled {
+    background-color: @bg_alt_color;
+    color:            @text_disabled_color;
+    border-color:     @border_color;
+}
+
+/* ── Entries (inputs) ─────────────────────────────────────────────────────── */
+
+entry {
+    background-color: @bg_color;
+    border:           1px solid @border_color;
+    border-radius:    8px;
+    padding:          7px 12px;
+    color:            @text_color;
+    caret-color:      @accent_color;
+    box-shadow:       none;
+}
+
+entry:focus {
+    border-color: @accent_color;
+    box-shadow:   0 0 0 3px rgba(91,141,238,0.18);
+}
+
+entry:disabled {
+    color:            @text_disabled_color;
+    background-color: @bg_alt_color;
+}
+
+/* ── Lists and rows ───────────────────────────────────────────────────────── */
+
+list,
+.list {
+    background-color: @bg_color;
+    border-radius:    10px;
+}
+
+row {
+    padding:          8px 12px;
+    border-radius:    8px;
+    transition:       background-color 100ms ease;
+}
+
+row:hover    { background-color: rgba(255,255,255,0.04); }
+row:selected { background-color: rgba(91,141,238,0.18); color: @text_color; }
+row:active   { background-color: rgba(91,141,238,0.28); }
+
+/* ── Sidebar ──────────────────────────────────────────────────────────────── */
+
+.sidebar {
+    background-color: @bg_alt_color;
+    border-right:     1px solid @border_color;
+}
+
+.sidebar row { border-radius: 8px; margin: 2px 8px; }
+
+/* ── Scrollbars ───────────────────────────────────────────────────────────── */
+
+scrollbar {
+    background-color: transparent;
+}
+
+scrollbar slider {
+    background-color: rgba(255,255,255,0.15);
+    border-radius:    4px;
+    min-width:        6px;
+    min-height:       6px;
+    margin:           2px;
+}
+
+scrollbar slider:hover  { background-color: rgba(255,255,255,0.25); }
+scrollbar slider:active { background-color: rgba(255,255,255,0.35); }
+
+scrollbar.horizontal slider { min-height: 6px; }
+scrollbar.vertical   slider { min-width:  6px; }
+
+scrollbar button { opacity: 0; min-height: 0; min-width: 0; }
+
+/* ── Menus ────────────────────────────────────────────────────────────────── */
+
+menu,
+.menu,
+.context-menu {
+    background-color: @bg_alt_color;
+    border:           1px solid @border_color;
+    border-radius:    12px;
+    padding:          6px;
+    box-shadow:       0 20px 60px rgba(0,0,0,0.5);
+}
+
+menuitem {
+    border-radius: 7px;
+    padding:       5px 10px;
+    color:         @text_color;
+}
+
+menuitem:hover  { background-color: @accent_color; color: white; }
+menuitem:active { background-color: shade(@accent_color, 0.9); }
+
+separator.menuitem {
+    background-color: @border_color;
+    margin:           4px 8px;
+    min-height:       1px;
+    padding:          0;
+}
+
+/* ── Popovers ─────────────────────────────────────────────────────────────── */
+
+popover {
+    background-color: @bg_alt_color;
+    border:           1px solid @border_color;
+    border-radius:    12px;
+    padding:          8px;
+    box-shadow:       0 16px 48px rgba(0,0,0,0.45);
+}
+
+/* ── Notebook (tabs) ──────────────────────────────────────────────────────── */
+
+notebook header {
+    background-color: @bg_alt_color;
+    border-bottom:    1px solid @border_color;
+    padding:          0 4px;
+}
+
+notebook tab {
+    padding:          8px 16px;
+    border-radius:    0;
+    border:           none;
+    color:            @text_dim_color;
+    font-weight:      500;
+}
+
+notebook tab:checked {
+    color:            @text_color;
+    box-shadow:       inset 0 -2px @accent_color;
+    background:       transparent;
+}
+
+notebook tab:hover { color: @text_color; background: rgba(255,255,255,0.04); }
+
+/* ── Switches (toggles) ───────────────────────────────────────────────────── */
+
+switch {
+    border-radius: 100px;
+    background:    @surface_color;
+    border:        none;
+    min-height:    22px;
+    min-width:     44px;
+}
+
+switch:checked { background: @accent_color; }
+
+switch slider {
+    background:    white;
+    border-radius: 100px;
+    margin:        2px;
+    min-width:     18px;
+    min-height:    18px;
+    box-shadow:    0 1px 3px rgba(0,0,0,0.3);
+}
+
+/* ── Progress bars ────────────────────────────────────────────────────────── */
+
+progressbar trough {
+    background-color: @surface_color;
+    border-radius:    4px;
+    min-height:       6px;
+}
+
+progressbar progress {
+    background-color: @accent_color;
+    border-radius:    4px;
+}
+
+/* ── Checkboxes & Radios ──────────────────────────────────────────────────── */
+
+checkbutton check,
+radiobutton radio {
+    background-color: @bg_color;
+    border:           2px solid @surface_alt_color;
+    min-width:        18px;
+    min-height:       18px;
+}
+
+checkbutton check { border-radius: 5px; }
+radiobutton radio { border-radius: 50%; }
+
+checkbutton check:checked,
+radiobutton radio:checked {
+    background-color: @accent_color;
+    border-color:     @accent_color;
+    color:            white;
+}
+
+/* ── Tooltips ─────────────────────────────────────────────────────────────── */
+
+tooltip {
+    background-color: @bg_alt_color;
+    border:           1px solid @border_color;
+    border-radius:    8px;
+    padding:          5px 10px;
+    color:            @text_color;
+    box-shadow:       0 4px 16px rgba(0,0,0,0.4);
+}
+
+/* ── Statusbar ────────────────────────────────────────────────────────────── */
+
+statusbar {
+    background-color: @bg_alt_color;
+    border-top:       1px solid @border_color;
+    padding:          2px 8px;
+    font-size:        12px;
+    color:            @text_dim_color;
+}
+
+/* ── Treeview ─────────────────────────────────────────────────────────────── */
+
+treeview {
+    background-color: @bg_color;
+    border-radius:    8px;
+}
+
+treeview header button {
+    background:    transparent;
+    border:        none;
+    border-right:  1px solid @border_color;
+    border-radius: 0;
+    color:         @text_dim_color;
+    font-weight:   600;
+    font-size:     11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+treeview:selected {
+    background-color: rgba(91,141,238,0.18);
+    color:            @text_color;
+}
+
+/* ── File chooser ─────────────────────────────────────────────────────────── */
+
+filechooser .path-bar button {
+    border-radius: 6px;
+    padding:       4px 8px;
+    font-size:     13px;
+}
+
+/* ── Infobar ──────────────────────────────────────────────────────────────── */
+
+infobar {
+    border-radius: 8px;
+    padding:       8px 12px;
+    margin:        4px;
+}
+
+infobar.info     { background-color: rgba(91,141,238,0.15); border: 1px solid rgba(91,141,238,0.3); }
+infobar.warning  { background-color: rgba(255,214,10,0.12); border: 1px solid rgba(255,214,10,0.3); }
+infobar.error    { background-color: rgba(255,69,58,0.12);  border: 1px solid rgba(255,69,58,0.3); }
+infobar.question { background-color: rgba(48,209,88,0.12);  border: 1px solid rgba(48,209,88,0.3); }

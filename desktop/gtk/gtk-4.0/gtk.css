@@ -1,0 +1,32 @@
+/*
+ * Omni OS — GTK 4 Theme
+ * Imports and extends GTK 3 base; GTK4 uses the same CSS engine
+ */
+
+@import url("../gtk-3.0/gtk.css");
+
+/* GTK4-specific overrides */
+
+/* Libadwaita integration — override AdwHeaderBar etc. */
+headerbar {
+    background-color: rgba(28,28,30,0.85);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter:         blur(20px);
+}
+
+/* AdwActionRow */
+row.activatable:hover {
+    background-color: rgba(255,255,255,0.04);
+}
+
+/* AdwPreferencesGroup */
+.preferences {
+    background-color: transparent;
+}
+
+preferencesgroup > box > box {
+    background-color: #1c1c1e;
+    border-radius:    12px;
+    border:           1px solid rgba(255,255,255,0.08);
+    overflow:         hidden;
+}

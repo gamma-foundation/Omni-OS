@@ -1,0 +1,97 @@
+{
+  "browser": {
+    "check_default_browser": false,
+    "show_home_button": false,
+    "enable_spellchecking": true,
+    "custom_chrome_frame": false
+  },
+
+  "bookmark_bar": {
+    "show_on_all_tabs": false
+  },
+
+  "distribution": {
+    "import_bookmarks": false,
+    "import_history": false,
+    "import_search_engine": false,
+    "suppress_first_run_bubble": true,
+    "suppress_first_run_default_browser_prompt": true,
+    "do_not_launch_chrome": false,
+    "do_not_register_for_update_launch": true,
+    "show_welcome_page": false,
+    "skip_first_run_ui": true,
+    "make_chrome_default": false,
+    "make_chrome_default_for_user": false
+  },
+
+  "first_run_tabs": [
+    "chrome://newtab/"
+  ],
+
+  "homepage": "chrome://newtab/",
+  "homepage_is_newtabpage": true,
+
+  "session": {
+    "restore_on_startup": 1
+  },
+
+  "search": {
+    "suggest_enabled": true
+  },
+
+  "privacy": {
+    "reporting_enabled": false,
+    "alternate_error_pages_enabled": false
+  },
+
+  "net": {
+    "network_prediction_options": 2
+  },
+
+  "safebrowsing": {
+    "enabled": true,
+    "enhanced": false
+  },
+
+  "translate": {
+    "enabled": true
+  },
+
+  "profile": {
+    "default_content_setting_values": {
+      "notifications": 2,
+      "media_stream_camera": 2,
+      "media_stream_mic": 2,
+      "geolocation": 2
+    },
+    "password_manager_enabled": true,
+    "content_settings": {
+      "exceptions": {}
+    }
+  },
+
+  "devtools": {
+    "preferences": {
+      "uiTheme": "\"dark\""
+    }
+  },
+
+  "extensions": {
+    "ui": {
+      "developer_mode": false
+    }
+  },
+
+  "signin": {
+    "allowed": true
+  },
+
+  "sync_promo": {
+    "show_on_first_run_allowed": false
+  },
+
+  "autofill": {
+    "enabled": true,
+    "credit_card_enabled": false
+  }
+}

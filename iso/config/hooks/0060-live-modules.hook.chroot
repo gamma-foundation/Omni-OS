@@ -1,0 +1,29 @@
+#!/bin/sh
+# Omni OS — ensure the initramfs can mount the live medium.
+# Explicitly lists the storage/filesystem modules the live boot depends on
+# and REGENERATES the initramfs (hooks run after the linux-image postinst
+# already generated it, so an explicit update-initramfs is required).
+set -e
+
+CONF=/etc/initramfs-tools/modules
+mkdir -p /etc/initramfs-tools
+touch "$CONF"
+
+if ! grep -q "^# omni-live-modules" "$CONF" 2>/dev/null; then
+    cat >> "$CONF" << 'EOF'
+
+# omni-live-modules: required for live-boot on VMs and bare metal
+virtio_pci
+virtio_blk
+virtio_scsi
+sr_mod
+cdrom
+isofs
+overlay
+squashfs
+EOF
+fi
+
+# Regenerate every initramfs so the module list takes effect
+update-initramfs -u -k all
+exit 0

@@ -1,0 +1,20 @@
+/*
+ * Omni OS — KWin Script: Rounded Corners + Window Shadows
+ * Applied to all normal windows; excluded: fullscreen, dock, panels
+ */
+
+const RADIUS   = 12;   // px — macOS uses ~10-12
+const EXCLUDE  = ["plasmashell", "latte-dock", "krunner", "yakuake"];
+
+function applyRounding(client) {
+    if (!client || client.specialWindow) return;
+    if (EXCLUDE.indexOf(client.resourceClass) !== -1) return;
+
+    // KWin 5.27+ exposes windowDecorationPlugin
+    if (typeof client.windowDecorationPlugin !== "undefined") {
+        client.windowDecorationPlugin.cornerRadius = RADIUS;
+    }
+}
+
+workspace.clientAdded.connect(applyRounding);
+workspace.clientList().forEach(applyRounding);

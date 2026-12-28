@@ -1,0 +1,34 @@
+# Omni Plasma Theme — Color Definitions
+# All panels, tooltips, dialogs use these values
+
+[Colors:Button]
+BackgroundNormal=44,44,46
+BackgroundAlternate=54,54,58
+ForegroundNormal=235,235,245
+ForegroundInactive=108,108,120
+DecorationFocus=91,141,238
+DecorationHover=91,141,238
+
+[Colors:View]
+BackgroundNormal=28,28,30
+BackgroundAlternate=36,36,38
+ForegroundNormal=235,235,245
+ForegroundInactive=108,108,120
+DecorationFocus=91,141,238
+DecorationHover=91,141,238
+
+[Colors:Window]
+BackgroundNormal=22,22,24
+BackgroundAlternate=28,28,30
+ForegroundNormal=235,235,245
+ForegroundInactive=108,108,120
+DecorationFocus=91,141,238
+DecorationHover=91,141,238
+
+[Colors:Selection]
+BackgroundNormal=91,141,238
+ForegroundNormal=255,255,255
+
+[Colors:Tooltip]
+BackgroundNormal=30,30,32
+ForegroundNormal=235,235,245

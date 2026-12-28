@@ -1,0 +1,48 @@
+# Omni Browser — Chromium GN build flags
+# Pass to `gn gen out/Omni --args="$(cat build-flags.gni)"`
+
+# Branding
+chrome_is_omni = true
+chromium_branding_path = "//chrome/app/theme/omni"
+
+# Strip Google-specific features (ungoogled style)
+safe_browsing_mode = 1
+enable_reporting = false
+enable_chromium_updater = false
+enable_google_now = false
+enable_supervised_users = false
+enable_background_mode = false
+enable_google_branded_features = false
+
+# Performance
+is_debug = false
+is_official_build = true
+use_thin_lto = true
+use_lld = true
+symbol_level = 0
+enable_nacl = false
+
+# Codec support — include all for media playback
+proprietary_codecs = true
+ffmpeg_branding = "Chrome"
+
+# Platform
+target_os = "linux"
+target_cpu = "x64"
+
+# Enable Wayland + X11
+use_ozone = true
+ozone_platform_wayland = true
+ozone_platform_x11 = true
+ozone_platform = "wayland"
+
+# VA-API hardware video acceleration
+use_vaapi = true
+
+# System libs (smaller binary, uses Debian packages)
+use_system_libdrm = true
+use_system_minigbm = true
+use_system_libffi = true
+
+# Disable crash reporting to Google
+disable_fieldtrial_testing_config = true

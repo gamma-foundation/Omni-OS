@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Omni Launcher
+GenericName=Application Launcher
+Comment=Spotlight-style launcher (Meta+Space)
+Exec=omni-launcher
+Icon=omni-launcher
+Terminal=false
+Categories=Qt;KDE;Utility;
+Keywords=launcher;search;spotlight;apps;
+StartupNotify=false
+StartupWMClass=omni-launcher
+NoDisplay=true

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Editor
+GenericName=Text Editor
+Comment=Edit text files and code
+Exec=kate %U
+Icon=omni-editor
+Categories=Utility;TextEditor;Development;
+Keywords=text;editor;code;kate;
+StartupNotify=true
+StartupWMClass=kate
+MimeType=text/plain;text/x-readme;text/x-log;application/x-zerosize;

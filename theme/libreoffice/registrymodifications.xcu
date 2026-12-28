@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Omni OS — LibreOffice configuration overrides
+  Deployed to ~/.config/libreoffice/4/user/registrymodifications.xcu
+-->
+<oor:items xmlns:oor="http://openoffice.org/2001/registry"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:xsi="http://www.w3.org/1999/XMLSchema-instance">
+
+  <!-- ── UI theme: dark ────────────────────────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/Misc">
+    <prop oor:name="UseSystemUITheme" oor:op="fuse">
+      <value>false</value>
+    </prop>
+  </item>
+  <item oor:path="/org.openoffice.Office.Common/Misc">
+    <prop oor:name="ApplicationAppearance" oor:op="fuse">
+      <!-- 3 = dark mode -->
+      <value>3</value>
+    </prop>
+  </item>
+
+  <!-- ── Icon theme: Sugarcoat (rounded, macOS-like) ───────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/Misc">
+    <prop oor:name="SymbolStyle" oor:op="fuse">
+      <value>sugarcoat</value>
+    </prop>
+  </item>
+
+  <!-- ── Toolbar style: use Notebookbar (ribbon-like, macOS Pages feel) ── -->
+  <item oor:path="/org.openoffice.Office.Writer/Layout/Other">
+    <prop oor:name="TabStop" oor:op="fuse">
+      <value>1250</value>
+    </prop>
+  </item>
+
+  <!-- ── Default fonts matching Omni OS ───────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Writer/DefaultFont">
+    <prop oor:name="Standard" oor:op="fuse">
+      <value>Inter</value>
+    </prop>
+    <prop oor:name="Heading" oor:op="fuse">
+      <value>Inter</value>
+    </prop>
+    <prop oor:name="Caption" oor:op="fuse">
+      <value>Inter</value>
+    </prop>
+    <prop oor:name="Index" oor:op="fuse">
+      <value>Inter</value>
+    </prop>
+  </item>
+  <item oor:path="/org.openoffice.Office.Common/Font/SourceViewFont">
+    <prop oor:name="FontName" oor:op="fuse">
+      <value>JetBrains Mono</value>
+    </prop>
+    <prop oor:name="FontHeight" oor:op="fuse">
+      <value>110</value>
+    </prop>
+  </item>
+
+  <!-- ── Default font size 13pt ───────────────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Writer/DefaultFont">
+    <prop oor:name="StandardHeight" oor:op="fuse">
+      <value>1320</value>
+    </prop>
+  </item>
+
+  <!-- ── Hide splash screen ────────────────────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/Misc">
+    <prop oor:name="ShowLogo" oor:op="fuse">
+      <value>false</value>
+    </prop>
+  </item>
+
+  <!-- ── Disable "Start Center" — open file dialog directly ───────────── -->
+  <item oor:path="/org.openoffice.Office.Common/Misc">
+    <prop oor:name="BackgroundTaskbar" oor:op="fuse">
+      <value>false</value>
+    </prop>
+  </item>
+
+  <!-- ── Auto-save every 5 min ─────────────────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/Save/Document">
+    <prop oor:name="AutoSaveTimeIntervall" oor:op="fuse">
+      <value>5</value>
+    </prop>
+  </item>
+
+  <!-- ── Default save format: ODF (not MS Office) ──────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/Save/Document">
+    <prop oor:name="WarnAlienFormat" oor:op="fuse">
+      <value>false</value>
+    </prop>
+  </item>
+
+  <!-- ── Smooth scrolling ──────────────────────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/View">
+    <prop oor:name="SmoothScroll" oor:op="fuse">
+      <value>true</value>
+    </prop>
+  </item>
+
+  <!-- ── Anti-aliased fonts ────────────────────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/View/Font">
+    <prop oor:name="AntiAliasing" oor:op="fuse">
+      <value>true</value>
+    </prop>
+  </item>
+
+  <!-- ── Sidebar closed by default (macOS Pages-like clean canvas) ─────── -->
+  <item oor:path="/org.openoffice.Office.Writer/Layout/Other">
+    <prop oor:name="ShowSidebar" oor:op="fuse">
+      <value>false</value>
+    </prop>
+  </item>
+
+  <!-- ── Recent docs: show 12 ──────────────────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/History">
+    <prop oor:name="Size" oor:op="fuse">
+      <value>12</value>
+    </prop>
+  </item>
+
+  <!-- ── Macro security: medium ────────────────────────────────────────── -->
+  <item oor:path="/org.openoffice.Office.Common/Security/Scripting">
+    <prop oor:name="MacroSecurityLevel" oor:op="fuse">
+      <value>1</value>
+    </prop>
+  </item>
+
+</oor:items>

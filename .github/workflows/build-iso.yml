@@ -1,0 +1,75 @@
+name: Build Omni OS ISO
+
+# Builds the user-facing amd64 ISO and attaches it to a GitHub Release.
+# Users download the ISO — they never see Debian, live-build or scripts.
+#
+#   • push a tag (v1.0.0)  → full build + GitHub Release with the ISO
+#   • manual dispatch      → build only, uploaded as a workflow artifact
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  build-iso:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y \
+            live-build debootstrap rsync squashfs-tools xorriso \
+            isolinux syslinux-efi grub-pc-bin grub-efi-amd64-bin \
+            mtools dosfstools \
+            build-essential pkg-config \
+            libwebkit2gtk-4.1-dev libssl-dev libgtk-3-dev librsvg2-dev
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install Tauri CLI
+        run: cargo install tauri-cli --locked
+
+      - name: Compile the Tauri apps
+        run: |
+          set -e
+          for app in assistant apps/settings apps/launcher; do
+            (cd "$app" && cargo build --release)
+          done
+
+      - name: Stage apps into the ISO
+        run: |
+          set -e
+          STAGE=iso/config/includes.chroot
+          mkdir -p "$STAGE/usr/local/bin" "$STAGE/usr/share/applications"
+          install -m755 assistant/target/release/omni-assistant      "$STAGE/usr/local/bin/"
+          install -m755 apps/settings/target/release/omni-settings   "$STAGE/usr/local/bin/"
+          install -m755 apps/launcher/target/release/omni-launcher   "$STAGE/usr/local/bin/"
+          cp apps/desktop-files/*.desktop "$STAGE/usr/share/applications/"
+
+      - name: Build the ISO
+        run: |
+          cd iso
+          sudo -E env "PATH=$PATH" ARCH=amd64 ./build-iso.sh
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: omni-os-iso
+          path: |
+            iso/output/*.iso
+            iso/output/*.sha256
+
+      - name: Attach ISO to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            iso/output/*.iso
+            iso/output/*.sha256
+          generate_release_notes: true

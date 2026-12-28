@@ -1,0 +1,15 @@
+The panel-background.svgz asset must be an SVG with:
+  - Transparent fill so KWin blur shows through
+  - Subtle dark overlay: rgba(13,13,15, 0.72)
+  - No border on top panel; 12px radius on all sides for floating dock
+
+The SVG structure Plasma expects:
+  Elements: center, top, bottom, left, right,
+            topleft, topright, bottomleft, bottomright,
+            hint-stretch-borders (optional)
+
+Generate with:
+  scripts/generate-panel-assets.sh
+
+Or use any existing dark translucent Plasma theme as a base
+(e.g. Breeze Dark) and patch colors to match OmniDark palette.
