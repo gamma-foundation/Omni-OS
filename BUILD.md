@@ -18,7 +18,7 @@ three Tauri apps inside the container, and drops the ISO into `iso/output/`.
 
 > **For users:** none of this is needed to *use* Omni OS. Download the
 > ready-made ISO from the
-> [GitHub Releases](https://github.com/ker0s3ner/Omni-OS/releases) page —
+> [GitHub Releases](https://github.com/gamma-foundation/Omni-OS/releases) page —
 > CI builds and publishes it automatically for every version tag.
 
 ## Prerequisites
@@ -61,7 +61,7 @@ sudo apt install -y \
 
 ```bash
 # Clone the repository
-git clone https://github.com/ker0s3ner/Omni-OS.git
+git clone https://github.com/gamma-foundation/Omni-OS.git
 cd Omni-OS
 
 # Navigate to ISO directory
@@ -80,7 +80,7 @@ sudo ./build-iso.sh
 
 ```bash
 # Clone with submodules (if any)
-git clone --recursive https://github.com/ker0s3ner/Omni-OS.git
+git clone --recursive https://github.com/gamma-foundation/Omni-OS.git
 cd omni-os
 
 # Verify structure

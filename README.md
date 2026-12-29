@@ -69,7 +69,7 @@ Or use [Balena Etcher](https://balena.io/etcher/) for a GUI option.
 See [BUILD.md](BUILD.md) for complete build instructions.
 
 ```bash
-git clone https://github.com/ker0s3ner/Omni-OS.git
+git clone https://github.com/gamma-foundation/Omni-OS.git
 cd Omni-OS/iso
 sudo ./build-iso.sh   # Debian/Linux host only — see BUILD.md
 ```

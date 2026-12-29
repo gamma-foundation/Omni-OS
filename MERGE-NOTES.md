@@ -1,7 +1,7 @@
 # Arch-Config → Omni-OS Merge Notes
 
 This repository is the continuation of **Omni-OS** (Debian 12 + KDE Plasma)
-after merging the useful parts of **ker0s3ner/Arch-Config** (a monochrome
+after merging the useful parts of **gamma-foundation/Arch-Config** (a monochrome
 Arch + Hyprland setup). The base stack decision was: **stay on Debian +
 KDE Plasma**, and re-implement Arch-Config's flagship desktop apps as
 **Tauri apps** so the whole custom-app layer shares one stack (Rust + web

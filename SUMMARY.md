@@ -152,7 +152,7 @@ Omni OS/
 ### Quick Build (Recommended)
 ```bash
 # Clone repository
-git clone https://github.com/ker0s3ner/Omni-OS.git
+git clone https://github.com/gamma-foundation/Omni-OS.git
 cd omni-os
 
 # Run master build script

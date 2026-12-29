@@ -106,7 +106,7 @@ source "$HOME/.cargo/env"
 The repository is on GitHub now, so no manual file transfer is needed:
 
 ```bash
-git clone https://github.com/ker0s3ner/Omni-OS.git
+git clone https://github.com/gamma-foundation/Omni-OS.git
 cd Omni-OS
 
 # Build everything (assistant, Omni Settings, Omni Launcher, then the ISO)
